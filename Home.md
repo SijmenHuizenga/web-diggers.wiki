@@ -6,3 +6,4 @@ Baserow has an API which is [documented here](https://baserow.schoolofdata.ch/ap
 
 The data can be downloaded in [CSV and JSON format here](https://github.com/SijmenHuizenga/web-diggers/tree/main/data)
 
+Inspired by projects like [Confederatio Ludens](https://chludens.ch/) we also wrote a short [data collection guide](https://github.com/SijmenHuizenga/web-diggers/blob/main/data/CONTRIBUTE.md#how-to-contribute-to-basel-2000).
